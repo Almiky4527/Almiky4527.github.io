@@ -1,0 +1,16 @@
+
+.divider {
+    margin: auto;
+    margin-bottom: 1em;
+
+    height: 2px;
+
+    background-color: rgba(0, 0, 0, 0.2);
+}
+.d-50 {
+    width: 50%;
+}
+
+.d-90 {
+    width: 90%;
+}

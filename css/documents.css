@@ -1,0 +1,25 @@
+
+.documents-title {
+    text-align: center;
+}
+
+.documents-table {
+    width: 100%;
+}
+
+.documents-td {
+    padding: 0.2em 0.5em;
+    width: 25%;
+    height: 1.3em
+}
+
+
+.document-container {
+    display: flex;
+
+    min-height: 5em;
+}
+
+.document-title {
+    min-width: 20%;
+}
